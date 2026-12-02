@@ -9,6 +9,7 @@
 </p>
 
 ### 见字如面，我是 [ANnianExplorer](https://github.com/ANnianExplorer) 👋
+这是我的博客：[CSDN](https://blog.csdn.net/AN_NI_112) 和 [GITHUB.IO](https://annianexplorer.github.io/BlogANnian/)
 
 中文 | [English](./README.en.md)
 
