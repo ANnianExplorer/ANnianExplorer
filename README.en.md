@@ -25,7 +25,7 @@ Focused on building reliable, scalable backend systems with clean engineering pr
 </p>
 
 - <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/rocket.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/rocket-light.svg" /><img src="./assets/icons/rocket.svg" width="16" height="16" alt="" /></picture> **Building**: [aiZhiKuResource](https://github.com/ANnianExplorer/aiZhiKuResource) — Multi-type resource management & AI content governance platform built with Spring Boot 3, Vue 3, and Spring AI Alibaba
-- <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/opensource.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/opensource-light.svg" /><img src="./assets/icons/opensource.svg" width="16" height="16" alt="" /></picture> **Open Source**: [aiZhiKuResource](https://github.com/ANnianExplorer/aiZhiKuResource) · [cc-ds-glm-image-mcpServer](https://github.com/ANnianExplorer/cc-ds-glm-image-mcpServer) ([all repositories](https://github.com/ANnianExplorer?tab=repositories))
+- <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/opensource.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/opensource-light.svg" /><img src="./assets/icons/opensource.svg" width="16" height="16" alt="" /></picture> **Open Source**: [aiZhiKuResource](https://github.com/ANnianExplorer/aiZhiKuResource) · [aiAgent](https://github.com/ANnianExplorer/aiAgent) · [aiPetShop](https://github.com/ANnianExplorer/aiPetShop) · [ai-ui-chatRoom](https://github.com/ANnianExplorer/ai-ui-chatRoom) · [cc-ds-glm-image-mcpServer](https://github.com/ANnianExplorer/cc-ds-glm-image-mcpServer) · [annian_office](https://github.com/ANnianExplorer/annian_office) ([all repositories](https://github.com/ANnianExplorer?tab=repositories))
 - <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/compass.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/compass-light.svg" /><img src="./assets/icons/compass.svg" width="16" height="16" alt="" /></picture> **Exploring**: Java backend architecture & concurrency, Spring AI Alibaba, RAG, Multi-Agent workflows, and MCP
 - <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/cpu.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/cpu-light.svg" /><img src="./assets/icons/cpu.svg" width="16" height="16" alt="" /></picture> **AI Dev Tools**: Codex · Cursor · Claude Code (CC) · Antigravity (AGY) · OpenCode · GitHub Copilot · Trae
 - <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/message.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/message-light.svg" /><img src="./assets/icons/message.svg" width="16" height="16" alt="" /></picture> **Ask me anything**: [Issues](https://github.com/ANnianExplorer/ANnianExplorer/issues)
@@ -51,9 +51,9 @@ Focused on building reliable, scalable backend systems with clean engineering pr
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,mysql,postgres,redis,docker,vue,ts,vite,git,idea,vscode,linux&theme=dark&perline=13" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,spring,mysql,postgres,redis,docker,vue,ts,vite,git,idea,vscode,linux&theme=light&perline=13" />
-    <img height="28" src="https://skillicons.dev/icons?i=java,spring,mysql,postgres,redis,docker,vue,ts,vite,git,idea,vscode,linux&theme=dark&perline=13" alt="Tech Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cmysql%2Cpostgres%2Credis%2Cdocker%2Cvue%2Cts%2Cvite%2Cgit%2Cidea%2Cvscode%2Clinux&theme=dark&perline=13" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cmysql%2Cpostgres%2Credis%2Cdocker%2Cvue%2Cts%2Cvite%2Cgit%2Cidea%2Cvscode%2Clinux&theme=light&perline=13" />
+    <img height="28" src="https://skillicons.dev/icons?i=java%2Cspring%2Cmysql%2Cpostgres%2Credis%2Cdocker%2Cvue%2Cts%2Cvite%2Cgit%2Cidea%2Cvscode%2Clinux&theme=dark&perline=13" alt="Tech Stack" />
   </picture>
 </p>
 

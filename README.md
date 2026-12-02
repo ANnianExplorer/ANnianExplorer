@@ -25,7 +25,7 @@ Java 后端开发者，AI 应用实践者与 Agent 学习者。
 </p>
 
 - <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/rocket.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/rocket-light.svg" /><img src="./assets/icons/rocket.svg" width="16" height="16" alt="" /></picture> **正在打造**：[aiZhiKuResource](https://github.com/ANnianExplorer/aiZhiKuResource) — 基于 Spring Boot 3 + Vue 3 + Spring AI Alibaba 的多类型资源管理与 AI 内容治理平台
-- <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/opensource.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/opensource-light.svg" /><img src="./assets/icons/opensource.svg" width="16" height="16" alt="" /></picture> **开源项目**：[aiZhiKuResource](https://github.com/ANnianExplorer/aiZhiKuResource) · [cc-ds-glm-image-mcpServer](https://github.com/ANnianExplorer/cc-ds-glm-image-mcpServer)（[全部仓库](https://github.com/ANnianExplorer?tab=repositories)）
+- <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/opensource.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/opensource-light.svg" /><img src="./assets/icons/opensource.svg" width="16" height="16" alt="" /></picture> **开源项目**：[aiZhiKuResource](https://github.com/ANnianExplorer/aiZhiKuResource) · [aiAgent](https://github.com/ANnianExplorer/aiAgent) · [aiPetShop](https://github.com/ANnianExplorer/aiPetShop) · [ai-ui-chatRoom](https://github.com/ANnianExplorer/ai-ui-chatRoom) · [cc-ds-glm-image-mcpServer](https://github.com/ANnianExplorer/cc-ds-glm-image-mcpServer) · [annian_office](https://github.com/ANnianExplorer/annian_office)（[全部仓库](https://github.com/ANnianExplorer?tab=repositories)）
 - <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/compass.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/compass-light.svg" /><img src="./assets/icons/compass.svg" width="16" height="16" alt="" /></picture> **正在探索**：Java 高并发与架构设计、Spring AI Alibaba、RAG、Multi-Agent 工作流与 MCP 生态
 - <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/cpu.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/cpu-light.svg" /><img src="./assets/icons/cpu.svg" width="16" height="16" alt="" /></picture> **AI 开发工具**：Codex · Cursor · Claude Code (CC) · Antigravity (AGY) · OpenCode · GitHub Copilot · Trae
 - <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/message.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/message-light.svg" /><img src="./assets/icons/message.svg" width="16" height="16" alt="" /></picture> **欢迎交流**：[Issues](https://github.com/ANnianExplorer/ANnianExplorer/issues)
@@ -51,9 +51,9 @@ Java 后端开发者，AI 应用实践者与 Agent 学习者。
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,mysql,postgres,redis,docker,vue,ts,vite,git,idea,vscode,linux&theme=dark&perline=13" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,spring,mysql,postgres,redis,docker,vue,ts,vite,git,idea,vscode,linux&theme=light&perline=13" />
-    <img height="28" src="https://skillicons.dev/icons?i=java,spring,mysql,postgres,redis,docker,vue,ts,vite,git,idea,vscode,linux&theme=dark&perline=13" alt="Tech Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cmysql%2Cpostgres%2Credis%2Cdocker%2Cvue%2Cts%2Cvite%2Cgit%2Cidea%2Cvscode%2Clinux&theme=dark&perline=13" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cmysql%2Cpostgres%2Credis%2Cdocker%2Cvue%2Cts%2Cvite%2Cgit%2Cidea%2Cvscode%2Clinux&theme=light&perline=13" />
+    <img height="28" src="https://skillicons.dev/icons?i=java%2Cspring%2Cmysql%2Cpostgres%2Credis%2Cdocker%2Cvue%2Cts%2Cvite%2Cgit%2Cidea%2Cvscode%2Clinux&theme=dark&perline=13" alt="Tech Stack" />
   </picture>
 </p>
 
