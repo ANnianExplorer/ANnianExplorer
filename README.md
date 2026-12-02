@@ -1,37 +1,82 @@
-## Hi there 👋
+<p align="center">
+  <a href="https://github.com/ANnianExplorer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+      <img src="./assets/banner.svg" alt="ANnianExplorer" />
+    </picture>
+  </a>
+</p>
 
-# ANnianExplorer
+### 见字如面，我是 [ANnianExplorer](https://github.com/ANnianExplorer) 👋
 
-<div align="center">
+中文 | [English](./README.en.md)
 
-# Java 开发者 × AI 应用实践者 × Agent 学习者
+Java 后端开发者，AI 应用实践者与 Agent 学习者。
 
-<br/>
-<img src="https://komarev.com/ghpvc/?username=ANnianExplorer&style=flat-square&color=2563EB" />
-<img src="https://img.shields.io/github/followers/ANnianExplorer?style=flat-square" />
-<img src="https://img.shields.io/github/stars/ANnianExplorer?style=flat-square" />
-</div>
-<br/><br/>
-<div align="center">
-<img src="https://img.shields.io/badge/Java-111827?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/SpringBoot-16a34a?style=for-the-badge&logo=springboot&logoColor=white" />
-<img src="https://img.shields.io/badge/SpringCloud-22c55e?style=for-the-badge&logo=spring&logoColor=white" />
-<img src="https://img.shields.io/badge/SpringAIAlibaba-0ea5e9?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Redis-dc2626?style=for-the-badge&logo=redis&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-1d4ed8?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2563eb?style=for-the-badge&logo=docker&logoColor=white" />
-<br/><br/>
-<img src="https://img.shields.io/badge/Vue-42b883?style=for-the-badge&logo=vuedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/RAG-7c3aed?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Agent-9333ea?style=for-the-badge" />
-<br/><br/>
-<img src="https://img.shields.io/badge/Claude_Code-f97316?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Cursor-111827?style=for-the-badge" />
-<img src="https://img.shields.io/badge/OpenCode-0f766e?style=for-the-badge" />
-<img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Trae-ef4444?style=for-the-badge" />
-</div>
-<div align="center">
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" />
-</div>
-</div>
+热衷于用工程化思维构建高可靠、可演进的后端服务，持续探索 Spring AI、RAG、Multi-Agent 与 MCP 等 AI 应用落地实践。
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg" />
+    <img src="./assets/quote-card.svg" alt="ANnianExplorer Quote" />
+  </picture>
+</p>
+
+- <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/rocket.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/rocket-light.svg" /><img src="./assets/icons/rocket.svg" width="16" height="16" alt="" /></picture> **正在打造**：[aiZhiKuResource](https://github.com/ANnianExplorer/aiZhiKuResource) — 基于 Spring Boot 3 + Vue 3 + Spring AI Alibaba 的多类型资源管理与 AI 内容治理平台
+- <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/opensource.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/opensource-light.svg" /><img src="./assets/icons/opensource.svg" width="16" height="16" alt="" /></picture> **开源项目**：[aiZhiKuResource](https://github.com/ANnianExplorer/aiZhiKuResource) · [cc-ds-glm-image-mcpServer](https://github.com/ANnianExplorer/cc-ds-glm-image-mcpServer)（[全部仓库](https://github.com/ANnianExplorer?tab=repositories)）
+- <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/compass.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/compass-light.svg" /><img src="./assets/icons/compass.svg" width="16" height="16" alt="" /></picture> **正在探索**：Java 高并发与架构设计、Spring AI Alibaba、RAG、Multi-Agent 工作流与 MCP 生态
+- <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/cpu.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/cpu-light.svg" /><img src="./assets/icons/cpu.svg" width="16" height="16" alt="" /></picture> **AI 开发工具**：Codex · Cursor · Claude Code (CC) · Antigravity (AGY) · OpenCode · GitHub Copilot · Trae
+- <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/message.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/message-light.svg" /><img src="./assets/icons/message.svg" width="16" height="16" alt="" /></picture> **欢迎交流**：[Issues](https://github.com/ANnianExplorer/ANnianExplorer/issues)
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=ANnianExplorer&style=flat-square&color=0078E7" alt="Profile Views" />
+  <a href="https://github.com/ANnianExplorer?tab=followers"><img src="https://img.shields.io/github/followers/ANnianExplorer?style=flat-square&color=38BDF8" alt="Followers" /></a>
+  <a href="https://github.com/ANnianExplorer?tab=repositories"><img src="https://img.shields.io/github/stars/ANnianExplorer?style=flat-square&color=0EA5E9" alt="Stars" /></a>
+  <a href="https://github.com/ANnianExplorer?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0078E7?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
+</p>
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/now-bar.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/now-bar-light.svg" />
+    <img src="./assets/now-bar.svg" alt="Now Bar" />
+  </picture>
+</p>
+
+---
+
+### 技术栈
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,mysql,postgres,redis,docker,vue,ts,vite,git,idea,vscode,linux&theme=dark&perline=13" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,spring,mysql,postgres,redis,docker,vue,ts,vite,git,idea,vscode,linux&theme=light&perline=13" />
+    <img height="28" src="https://skillicons.dev/icons?i=java,spring,mysql,postgres,redis,docker,vue,ts,vite,git,idea,vscode,linux&theme=dark&perline=13" alt="Tech Stack" />
+  </picture>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Spring_Cloud-16A34A?style=flat-square&logo=spring&logoColor=white" alt="Spring Cloud" />
+  <img src="https://img.shields.io/badge/Spring_AI_Alibaba-0EA5E9?style=flat-square" alt="Spring AI Alibaba" />
+  <img src="https://img.shields.io/badge/RAG-6366F1?style=flat-square" alt="RAG" />
+  <img src="https://img.shields.io/badge/Multi--Agent-8B5CF6?style=flat-square" alt="Multi-Agent" />
+  <img src="https://img.shields.io/badge/MCP-0284C7?style=flat-square" alt="MCP" />
+</p>
+
+---
+
+### 代码贡献
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ANnianExplorer/ANnianExplorer/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ANnianExplorer/ANnianExplorer/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/ANnianExplorer/ANnianExplorer/output/github-contribution-grid-snake.svg" alt="Contribution Snake" />
+  </picture>
+</p>
+
+---
+
+如果你对我的项目感兴趣，欢迎 Star 或通过 [Issues](https://github.com/ANnianExplorer/ANnianExplorer/issues) 与我交流 ✨

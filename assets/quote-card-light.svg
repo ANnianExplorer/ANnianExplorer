@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 42" width="100%" fill="none">
+  <rect x="0.5" y="0.5" width="899" height="41" rx="10" fill="#f0f8ff" stroke="#0078e7" stroke-opacity="0.28" stroke-width="1" />
+  <rect x="12" y="11" width="3.5" height="20" rx="1.75" fill="#0078e7" />
+  <text x="26" y="25.5" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13" fill="#334155">
+    <tspan fill="#0078e7" font-weight="600">ANnianExplorer</tspan>：「用扎实的代码打地基，用 AI 拓展工程想象力的边界 ✨」
+  </text>
+</svg>
